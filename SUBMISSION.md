@@ -14,9 +14,13 @@
 
 ## Live URL
 
+## Deployment Status
 
+A live deployment was attempted using multiple free-tier hosting providers (Railway and Render), but account-level free resource limits prevented successful public deployment within the assignment timebox.
 
-## Test accounts
+The application is fully functional locally and can be run in under 5 minutes using the provided setup instructions.
+
+A complete walkthrough video demonstrating all core functionality is included.
 
 | Name | Email |
 |---|---|

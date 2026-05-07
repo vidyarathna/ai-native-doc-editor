@@ -2,8 +2,7 @@
 
 A lightweight Google Docs-inspired document editor with rich-text editing, file upload, and sharing. Built with FastAPI + React in a 4–5 hour timebox.
 
-**Live demo:** https://your-deployment-url.com  
-**Test accounts:** vidya@example.com · divya@example.com · kavya@example.com (no passwords needed)
+**Test accounts:** Vidya (vidya@example.com) · Divya (divya@example.com) · Kavya (kavya@example.com) (no passwords needed)
 
 ---
 
@@ -38,8 +37,6 @@ A lightweight Google Docs-inspired document editor with rich-text editing, file 
 
 ```bash
 cd backend
-python -m venv venv
-source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn main:app --reload
 ```
@@ -58,9 +55,6 @@ App runs at `http://localhost:5173`.
 
 If you're running the backend somewhere other than localhost:8000, create a `.env` file in `frontend/`:
 
-```
-VITE_API_URL=https://your-backend-url.com
-```
 
 ### Running tests
 
