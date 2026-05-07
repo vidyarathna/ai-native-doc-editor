@@ -1,0 +1,99 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f8f7f4;
+  --surface: #ffffff;
+  --border: #e5e3de;
+  --border-strong: #ccc9c2;
+  --text: #1a1917;
+  --text-muted: #6b6960;
+  --text-subtle: #9c9990;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --accent-light: #eff6ff;
+  --danger: #dc2626;
+  --danger-light: #fef2f2;
+  --sidebar-width: 260px;
+  --toolbar-height: 48px;
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: var(--font);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input {
+  font-family: var(--font);
+}
+
+/* TipTap editor styles */
+.tiptap {
+  outline: none;
+  min-height: 100%;
+  line-height: 1.75;
+  font-size: 15px;
+  color: var(--text);
+}
+
+.tiptap p { margin-bottom: 0.75em; }
+.tiptap p:last-child { margin-bottom: 0; }
+
+.tiptap h1 { font-size: 2em; font-weight: 600; margin: 1.2em 0 0.5em; line-height: 1.2; }
+.tiptap h2 { font-size: 1.5em; font-weight: 600; margin: 1em 0 0.4em; line-height: 1.3; }
+.tiptap h3 { font-size: 1.25em; font-weight: 600; margin: 0.8em 0 0.3em; }
+
+.tiptap ul, .tiptap ol {
+  padding-left: 1.5em;
+  margin-bottom: 0.75em;
+}
+.tiptap li { margin-bottom: 0.2em; }
+
+.tiptap strong { font-weight: 600; }
+.tiptap em { font-style: italic; }
+.tiptap u { text-decoration: underline; }
+
+.tiptap blockquote {
+  border-left: 3px solid var(--border-strong);
+  padding-left: 1em;
+  color: var(--text-muted);
+  font-style: italic;
+  margin: 0.75em 0;
+}
+
+.tiptap code {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+  font-size: 0.9em;
+  font-family: 'Menlo', 'Monaco', monospace;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: var(--text-subtle);
+  pointer-events: none;
+  float: left;
+  height: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
